@@ -1,0 +1,8 @@
+Your Conversation Log:
+You: Hi, my name is Oleg
+AI: Hello Oleg! Nice to meet you. How can I assist you today?
+
+You: What is my name?
+AI: Your name is Oleg.
+
+End of Conversation
